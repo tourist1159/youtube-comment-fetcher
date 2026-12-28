@@ -22,7 +22,8 @@
       "おにや"
     ],
     "description": "#もこう　#切り抜き",
-    "members_only": true
+    "members_only": true,
+    "number_of_comments": 2729
   },
   {
     "video_id": "sXnzlNehR38",
@@ -67,7 +68,7 @@
       "おにや"
     ],
     "description": "#もこう　#切り抜き",
-    "chat_fetch_failures": 2
+    "number_of_comments": 0
   },
   {
     "video_id": "-GpzEnte0iU",
@@ -93,8 +94,8 @@
       "おにや"
     ],
     "description": "#もこう　#切り抜き",
-    "chat_fetch_failures": 2,
-    "available": false
+    "available": false,
+    "number_of_comments": 0
   },
   {
     "video_id": "i42ueTL8IzU",
