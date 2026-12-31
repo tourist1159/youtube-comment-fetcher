@@ -8,8 +8,8 @@
     "video_length": "00:04:27",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 8721,
-    "like_count": 1120,
+    "view_count": 31431,
+    "like_count": 3711,
     "tags": [
       "もこう",
       "星座になれたら",
@@ -27,7 +27,7 @@
     "video_length": "02:56:46",
     "type": "stream",
     "channel": "mokouliszt",
-    "like_count": 245,
+    "like_count": 249,
     "tags": [
       "もこう",
       "もこうの実況",
@@ -66,7 +66,8 @@
       "布団ちゃん",
       "おにや"
     ],
-    "description": "#もこう　#切り抜き"
+    "description": "#もこう　#切り抜き",
+    "available": false
   },
   {
     "video_id": "6Dwxs6xUWT8",
@@ -77,8 +78,8 @@
     "video_length": "00:11:53",
     "type": "video",
     "channel": "mokouliszt",
-    "view_count": 799,
-    "like_count": 56,
+    "view_count": 39464,
+    "like_count": 683,
     "tags": [
       "もこう",
       "もこうの実況"
@@ -93,8 +94,8 @@
     "video_length": "01:09:22",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 59302,
-    "like_count": 480,
+    "view_count": 110862,
+    "like_count": 684,
     "tags": [
       "もこう",
       "ゲーム",
@@ -112,8 +113,8 @@
     "video_length": "00:58:38",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 249791,
-    "like_count": 1116,
+    "view_count": 273324,
+    "like_count": 1188,
     "tags": [
       "もこう",
       "ゲーム",
@@ -133,8 +134,8 @@
     "video_length": "01:35:33",
     "type": "video",
     "channel": "mokouliszt",
-    "view_count": 37715,
-    "like_count": 479,
+    "view_count": 39013,
+    "like_count": 486,
     "tags": [
       "もこう",
       "もこうの実況"
@@ -176,8 +177,8 @@
     "video_length": "01:43:12",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 184550,
-    "like_count": 1118,
+    "view_count": 189314,
+    "like_count": 1138,
     "tags": [
       "もこう",
       "ゲーム",
@@ -195,8 +196,8 @@
     "video_length": "02:04:10",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 45771,
-    "like_count": 142,
+    "view_count": 45927,
+    "like_count": 143,
     "tags": [
       "もこう",
       "もこうの実況",
@@ -248,8 +249,8 @@
     "video_length": "00:59:25",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 290232,
-    "like_count": 1093,
+    "view_count": 292830,
+    "like_count": 1100,
     "tags": [
       "もこう",
       "ゲーム",
@@ -269,8 +270,8 @@
     "video_length": "00:29:08",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 217573,
-    "like_count": 1736,
+    "view_count": 222093,
+    "like_count": 1762,
     "tags": [
       "もこう",
       "健康",
@@ -287,8 +288,8 @@
     "video_length": "01:29:58",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 164107,
-    "like_count": 664,
+    "view_count": 165138,
+    "like_count": 665,
     "tags": [
       "もこう",
       "ゲーム",
@@ -308,8 +309,8 @@
     "video_length": "00:41:17",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 294892,
-    "like_count": 1302,
+    "view_count": 296757,
+    "like_count": 1306,
     "tags": [
       "もこう",
       "ゲーム",
@@ -328,7 +329,7 @@
     "video_length": "01:05:09",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 140721,
+    "view_count": 141351,
     "like_count": 716,
     "tags": [
       "もこう",
@@ -373,8 +374,8 @@
     "video_length": "00:07:04",
     "type": "video",
     "channel": "mokouliszt",
-    "view_count": 70354,
-    "like_count": 555,
+    "view_count": 71342,
+    "like_count": 563,
     "tags": [
       "もこう",
       "もこうの実況"
@@ -389,8 +390,8 @@
     "video_length": "00:17:11",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 436847,
-    "like_count": 2563,
+    "view_count": 440200,
+    "like_count": 2573,
     "tags": [
       "もこう",
       "二郎系",
@@ -409,8 +410,8 @@
     "video_length": "00:17:07",
     "type": "video",
     "channel": "mokouliszt",
-    "view_count": 51528,
-    "like_count": 446,
+    "view_count": 51823,
+    "like_count": 448,
     "tags": [
       "もこう",
       "もこうの実況"
@@ -425,8 +426,8 @@
     "video_length": "01:42:49",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 233519,
-    "like_count": 1065,
+    "view_count": 234596,
+    "like_count": 1066,
     "tags": [
       "もこう",
       "ゲーム",
@@ -446,7 +447,7 @@
     "video_length": "01:02:43",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 359430,
+    "view_count": 360415,
     "like_count": 1650,
     "tags": [
       "もこう",
@@ -467,8 +468,8 @@
     "video_length": "02:07:48",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 162225,
-    "like_count": 980,
+    "view_count": 162904,
+    "like_count": 986,
     "tags": [
       "もこう",
       "ゲーム",
@@ -486,8 +487,8 @@
     "video_length": "01:04:57",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 190580,
-    "like_count": 1122,
+    "view_count": 191620,
+    "like_count": 1125,
     "tags": [
       "もこう",
       "ゲーム",
@@ -507,7 +508,7 @@
     "video_length": "00:41:50",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 334975,
+    "view_count": 335545,
     "like_count": 1525,
     "tags": [
       "もこう",
@@ -529,8 +530,8 @@
     "video_length": "00:48:24",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 306011,
-    "like_count": 1231,
+    "view_count": 308498,
+    "like_count": 1236,
     "tags": [
       "もこう",
       "ゲーム",
@@ -603,8 +604,8 @@
     "video_length": "00:51:56",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 251699,
-    "like_count": 1246,
+    "view_count": 252749,
+    "like_count": 1248,
     "tags": [
       "もこう",
       "ゲーム",
@@ -622,8 +623,8 @@
     "video_length": "01:16:37",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 235715,
-    "like_count": 698,
+    "view_count": 236990,
+    "like_count": 699,
     "tags": [
       "もこう",
       "ゲーム",
@@ -642,8 +643,8 @@
     "video_length": "00:50:57",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 439320,
-    "like_count": 1522,
+    "view_count": 439703,
+    "like_count": 1523,
     "tags": [
       "もこう",
       "ゲーム",
@@ -664,8 +665,8 @@
     "video_length": "02:25:13",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 241328,
-    "like_count": 638,
+    "view_count": 242823,
+    "like_count": 640,
     "tags": [
       "もこう",
       "ゲーム",
@@ -686,8 +687,8 @@
     "video_length": "00:56:27",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 450781,
-    "like_count": 2260,
+    "view_count": 452530,
+    "like_count": 2266,
     "tags": [
       "もこう",
       "ゲーム",
@@ -705,7 +706,7 @@
     "video_length": "00:51:26",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 397200,
+    "view_count": 397934,
     "like_count": 1552,
     "tags": [
       "もこう",
@@ -727,8 +728,8 @@
     "video_length": "00:10:55",
     "type": "video",
     "channel": "mokouliszt",
-    "view_count": 95206,
-    "like_count": 1141,
+    "view_count": 95279,
+    "like_count": 1144,
     "tags": [
       "もこう",
       "もこうの実況"
@@ -744,7 +745,7 @@
     "video_length": "01:54:11",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 181345,
+    "view_count": 181748,
     "like_count": 543,
     "tags": [
       "もこう",
@@ -764,7 +765,7 @@
     "video_length": "03:27:56",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 104885,
+    "view_count": 104930,
     "like_count": 534,
     "tags": [
       "もこう",
@@ -790,7 +791,7 @@
     "video_length": "00:49:41",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 348815,
+    "view_count": 349144,
     "like_count": 1571,
     "tags": [
       "もこう",
@@ -811,7 +812,7 @@
     "video_length": "01:25:09",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 181851,
+    "view_count": 182114,
     "like_count": 574,
     "tags": [
       "もこう",
@@ -832,7 +833,7 @@
     "video_length": "01:37:14",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 193037,
+    "view_count": 193439,
     "like_count": 668,
     "tags": [
       "もこう",
@@ -854,8 +855,8 @@
     "video_length": "00:47:47",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 434426,
-    "like_count": 1726,
+    "view_count": 434878,
+    "like_count": 1728,
     "tags": [
       "もこう",
       "ゲーム",
@@ -875,7 +876,7 @@
     "video_length": "01:55:51",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 36445,
+    "view_count": 36466,
     "like_count": 195,
     "tags": [
       "もこう",
@@ -901,7 +902,7 @@
     "video_length": "01:11:31",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 171817,
+    "view_count": 172029,
     "like_count": 625,
     "tags": [
       "もこう",
@@ -948,7 +949,7 @@
     "video_length": "00:48:57",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 417668,
+    "view_count": 418082,
     "like_count": 1682,
     "tags": [
       "もこう",
@@ -994,7 +995,7 @@
     "video_length": "01:07:26",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 46833,
+    "view_count": 46840,
     "like_count": 253,
     "tags": [
       "もこう",
@@ -1020,8 +1021,8 @@
     "video_length": "01:35:16",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 289082,
-    "like_count": 1333,
+    "view_count": 289383,
+    "like_count": 1332,
     "tags": [
       "もこう",
       "ゲーム",
@@ -1040,8 +1041,8 @@
     "video_length": "00:58:22",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 319188,
-    "like_count": 1567,
+    "view_count": 319493,
+    "like_count": 1568,
     "tags": [
       "もこう",
       "ゲーム",
@@ -1059,8 +1060,8 @@
     "video_length": "02:40:58",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 274939,
-    "like_count": 2129,
+    "view_count": 274976,
+    "like_count": 2127,
     "tags": [
       "もこう",
       "もこうの実況",
@@ -1085,8 +1086,8 @@
     "video_length": "00:05:20",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 591629,
-    "like_count": 12559,
+    "view_count": 591697,
+    "like_count": 12558,
     "tags": [
       "もこう",
       "ゲーム",
@@ -1103,7 +1104,7 @@
     "video_length": "01:46:08",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 245817,
+    "view_count": 246295,
     "like_count": 1480,
     "tags": [
       "もこう",
@@ -1122,8 +1123,8 @@
     "video_length": "01:31:31",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 328647,
-    "like_count": 1789,
+    "view_count": 329228,
+    "like_count": 1794,
     "tags": [
       "もこう",
       "ゲーム",
@@ -1142,8 +1143,8 @@
     "video_length": "00:13:18",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 627826,
-    "like_count": 3388,
+    "view_count": 628131,
+    "like_count": 3389,
     "tags": [
       "もこう",
       "ラーメン",
@@ -1161,7 +1162,7 @@
     "video_length": "01:32:11",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 73602,
+    "view_count": 73615,
     "like_count": 381,
     "tags": [
       "もこう",
@@ -1179,7 +1180,7 @@
     "video_length": "00:44:15",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 25597,
+    "view_count": 25601,
     "like_count": 113,
     "tags": [
       "もこう",
@@ -1205,7 +1206,7 @@
     "video_length": "01:34:22",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 140513,
+    "view_count": 140603,
     "like_count": 863,
     "tags": [
       "もこう",
@@ -1225,7 +1226,7 @@
     "video_length": "04:06:03",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 102824,
+    "view_count": 102829,
     "like_count": 361,
     "tags": [
       "もこう",
@@ -1251,7 +1252,7 @@
     "video_length": "01:08:34",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 396367,
+    "view_count": 396887,
     "like_count": 1705,
     "tags": [
       "もこう",
@@ -1273,7 +1274,7 @@
     "video_length": "03:34:34",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 66076,
+    "view_count": 66077,
     "like_count": 226,
     "tags": [
       "もこう",
@@ -1299,7 +1300,7 @@
     "video_length": "01:59:11",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 37411,
+    "view_count": 37416,
     "like_count": 118,
     "tags": [
       "もこう",
@@ -1325,7 +1326,7 @@
     "video_length": "00:10:52",
     "type": "video",
     "channel": "mokouliszt",
-    "view_count": 80859,
+    "view_count": 80905,
     "like_count": 603,
     "tags": [
       "もこう",
@@ -1342,7 +1343,7 @@
     "video_length": "02:32:56",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 50758,
+    "view_count": 50762,
     "like_count": 149,
     "tags": [
       "もこう",
@@ -1394,8 +1395,8 @@
     "video_length": "01:29:34",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 301154,
-    "like_count": 1431,
+    "view_count": 301998,
+    "like_count": 1433,
     "tags": [
       "もこう",
       "ゲーム",
@@ -1414,7 +1415,7 @@
     "video_length": "06:46:55",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 135913,
+    "view_count": 135915,
     "like_count": 357,
     "tags": [
       "もこう",
@@ -1440,8 +1441,8 @@
     "video_length": "02:56:27",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 89099,
-    "like_count": 305,
+    "view_count": 89104,
+    "like_count": 304,
     "tags": [
       "もこう",
       "もこうの実況",
@@ -1466,8 +1467,8 @@
     "video_length": "01:00:03",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 363317,
-    "like_count": 1430,
+    "view_count": 363538,
+    "like_count": 1432,
     "tags": [
       "もこう",
       "ゲーム",
@@ -1512,7 +1513,7 @@
     "video_length": "01:13:14",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 235566,
+    "view_count": 235665,
     "like_count": 1641,
     "description": "#ハイゲ　#もこう"
   },
@@ -1525,8 +1526,8 @@
     "video_length": "02:47:29",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 150410,
-    "like_count": 490,
+    "view_count": 150596,
+    "like_count": 491,
     "tags": [
       "もこう",
       "ゲーム",
@@ -1545,7 +1546,7 @@
     "video_length": "00:46:58",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 300431,
+    "view_count": 300540,
     "like_count": 1232,
     "tags": [
       "もこう",
@@ -1566,7 +1567,7 @@
     "video_length": "00:35:43",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 470088,
+    "view_count": 470436,
     "like_count": 2235,
     "tags": [
       "もこう",
@@ -1586,8 +1587,8 @@
     "video_length": "02:13:55",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 219477,
-    "like_count": 1174,
+    "view_count": 219664,
+    "like_count": 1177,
     "tags": [
       "もこう",
       "ゲーム",
@@ -1606,8 +1607,8 @@
     "video_length": "00:31:37",
     "type": "video",
     "channel": "mokouliszt",
-    "view_count": 386523,
-    "like_count": 2050,
+    "view_count": 386759,
+    "like_count": 2052,
     "tags": [
       "もこう",
       "もこうの実況",
@@ -1651,7 +1652,7 @@
     "video_length": "01:00:17",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 359490,
+    "view_count": 359749,
     "like_count": 1417,
     "tags": [
       "もこう",
@@ -1699,7 +1700,7 @@
     "video_length": "01:02:37",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 162489,
+    "view_count": 162566,
     "like_count": 782,
     "tags": [
       "もこう",
@@ -1719,8 +1720,8 @@
     "video_length": "00:47:20",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 354039,
-    "like_count": 1351,
+    "view_count": 354249,
+    "like_count": 1350,
     "tags": [
       "もこう",
       "ゲーム",
@@ -1740,8 +1741,8 @@
     "video_length": "01:33:13",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 230692,
-    "like_count": 1317,
+    "view_count": 230912,
+    "like_count": 1319,
     "tags": [
       "もこう",
       "ゲーム",
@@ -1761,7 +1762,7 @@
     "video_length": "01:08:06",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 352832,
+    "view_count": 353007,
     "like_count": 1483,
     "tags": [
       "もこう",
@@ -1782,7 +1783,7 @@
     "video_length": "00:03:15",
     "type": "video",
     "channel": "mokouliszt",
-    "view_count": 95488,
+    "view_count": 95522,
     "like_count": 1527,
     "tags": [
       "もこう",
@@ -1824,7 +1825,7 @@
     "video_length": "00:06:59",
     "type": "video",
     "channel": "mokouliszt",
-    "view_count": 134171,
+    "view_count": 134194,
     "like_count": 1509,
     "tags": [
       "もこう",
@@ -1841,7 +1842,7 @@
     "video_length": "00:46:11",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 23459,
+    "view_count": 23461,
     "like_count": 109,
     "tags": [
       "もこう",
@@ -1867,8 +1868,8 @@
     "video_length": "01:22:57",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 269115,
-    "like_count": 1673,
+    "view_count": 269266,
+    "like_count": 1674,
     "tags": [
       "もこう",
       "ゲーム",
@@ -1886,7 +1887,7 @@
     "video_length": "00:51:48",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 436028,
+    "view_count": 436252,
     "like_count": 1731,
     "tags": [
       "もこう",
@@ -1907,7 +1908,7 @@
     "video_length": "02:38:07",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 84460,
+    "view_count": 84470,
     "like_count": 553,
     "tags": [
       "もこう",
@@ -1925,8 +1926,8 @@
     "video_length": "03:21:04",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 295141,
-    "like_count": 1488,
+    "view_count": 295422,
+    "like_count": 1489,
     "tags": [
       "もこう",
       "ゲーム",
@@ -1945,7 +1946,7 @@
     "video_length": "01:40:29",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 188244,
+    "view_count": 188306,
     "like_count": 1586,
     "tags": [
       "もこう",
@@ -1966,8 +1967,8 @@
     "video_length": "01:39:26",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 207379,
-    "like_count": 947,
+    "view_count": 207542,
+    "like_count": 949,
     "tags": [
       "もこう",
       "ゲーム",
@@ -1985,8 +1986,8 @@
     "video_length": "00:44:10",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 322643,
-    "like_count": 1463,
+    "view_count": 323219,
+    "like_count": 1464,
     "tags": [
       "もこう",
       "ゲーム",
@@ -2006,7 +2007,7 @@
     "video_length": "01:09:13",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 216267,
+    "view_count": 216403,
     "like_count": 1095,
     "tags": [
       "もこう",
@@ -2027,7 +2028,7 @@
     "video_length": "05:10:56",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 194342,
+    "view_count": 194355,
     "like_count": 697,
     "tags": [
       "もこう",
@@ -2045,7 +2046,7 @@
     "video_length": "03:46:16",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 215973,
+    "view_count": 215981,
     "like_count": 912,
     "tags": [
       "もこう",
@@ -2063,7 +2064,7 @@
     "video_length": "00:38:32",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 499853,
+    "view_count": 500002,
     "like_count": 3642,
     "tags": [
       "もこう",
@@ -2081,8 +2082,8 @@
     "video_length": "00:55:46",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 506894,
-    "like_count": 1835,
+    "view_count": 507357,
+    "like_count": 1836,
     "tags": [
       "もこう",
       "ゲーム",
@@ -2129,7 +2130,7 @@
     "video_length": "03:42:04",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 86256,
+    "view_count": 86257,
     "like_count": 308,
     "tags": [
       "もこう",
@@ -2181,8 +2182,8 @@
     "video_length": "02:57:36",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 213663,
-    "like_count": 1485,
+    "view_count": 213706,
+    "like_count": 1486,
     "tags": [
       "もこう",
       "ゲーム",
@@ -2203,8 +2204,8 @@
     "video_length": "00:10:13",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 267156,
-    "like_count": 2284,
+    "view_count": 267221,
+    "like_count": 2285,
     "tags": [
       "もこう",
       "ゲーム",
@@ -2222,7 +2223,7 @@
     "video_length": "01:20:54",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 201135,
+    "view_count": 201289,
     "like_count": 791,
     "tags": [
       "もこう",
@@ -2244,7 +2245,7 @@
     "video_length": "00:15:58",
     "type": "video",
     "channel": "mokouliszt",
-    "view_count": 173425,
+    "view_count": 173482,
     "like_count": 762,
     "tags": [
       "もこう",
@@ -2261,8 +2262,8 @@
     "video_length": "01:17:01",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 501915,
-    "like_count": 1952,
+    "view_count": 502496,
+    "like_count": 1953,
     "tags": [
       "もこう",
       "ゲーム",
@@ -2283,8 +2284,8 @@
     "video_length": "00:00:59",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 67036,
-    "like_count": 1317,
+    "view_count": 67094,
+    "like_count": 1318,
     "tags": [
       "もこう",
       "ゲーム",
@@ -2301,8 +2302,8 @@
     "video_length": "01:16:53",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 223211,
-    "like_count": 1002,
+    "view_count": 223354,
+    "like_count": 1003,
     "tags": [
       "もこう",
       "ゲーム",
@@ -2347,8 +2348,8 @@
     "video_length": "00:54:48",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 330890,
-    "like_count": 1416,
+    "view_count": 331089,
+    "like_count": 1419,
     "tags": [
       "もこう",
       "ゲーム",
@@ -2368,8 +2369,8 @@
     "video_length": "00:13:15",
     "type": "video",
     "channel": "mokouliszt",
-    "view_count": 101814,
-    "like_count": 982,
+    "view_count": 101871,
+    "like_count": 983,
     "tags": [
       "もこう",
       "もこうの実況"
@@ -2385,7 +2386,7 @@
     "video_length": "00:43:03",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 273846,
+    "view_count": 274029,
     "like_count": 1390,
     "tags": [
       "もこう",
@@ -2404,7 +2405,7 @@
     "video_length": "01:55:17",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 38196,
+    "view_count": 38197,
     "like_count": 137,
     "tags": [
       "もこう",
@@ -2430,7 +2431,7 @@
     "video_length": "00:54:10",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 388357,
+    "view_count": 388515,
     "like_count": 1677,
     "tags": [
       "もこう",
@@ -2451,7 +2452,7 @@
     "video_length": "00:25:45",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 198333,
+    "view_count": 198381,
     "like_count": 1582,
     "tags": [
       "もこう",
@@ -2470,8 +2471,8 @@
     "video_length": "02:44:43",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 207621,
-    "like_count": 1536,
+    "view_count": 207687,
+    "like_count": 1537,
     "tags": [
       "もこう",
       "ゲーム",
@@ -2490,7 +2491,7 @@
     "video_length": "01:27:00",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 324510,
+    "view_count": 324692,
     "like_count": 1267,
     "tags": [
       "もこう",
@@ -2529,7 +2530,7 @@
     "video_length": "01:27:05",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 201454,
+    "view_count": 201519,
     "like_count": 1079,
     "tags": [
       "もこう",
@@ -2576,7 +2577,7 @@
     "video_length": "00:10:12",
     "type": "video",
     "channel": "mokouliszt",
-    "view_count": 95997,
+    "view_count": 96020,
     "like_count": 767,
     "tags": [
       "もこう",
@@ -2593,8 +2594,8 @@
     "video_length": "00:40:37",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 394627,
-    "like_count": 1534,
+    "view_count": 394734,
+    "like_count": 1535,
     "tags": [
       "もこう",
       "ゲーム",
@@ -2611,7 +2612,7 @@
     "video_length": "01:56:17",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 177791,
+    "view_count": 177831,
     "tags": [
       "もこう",
       "ゲーム",
@@ -2657,7 +2658,7 @@
     "video_length": "00:47:01",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 268626,
+    "view_count": 268692,
     "tags": [
       "もこう",
       "ゲーム",
@@ -2676,7 +2677,7 @@
     "video_length": "01:09:57",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 241454,
+    "view_count": 241493,
     "tags": [
       "もこう",
       "ゲーム",
@@ -2694,7 +2695,7 @@
     "video_length": "04:25:12",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 85249,
+    "view_count": 85250,
     "tags": [
       "もこう",
       "もこうの実況",
@@ -2720,7 +2721,7 @@
     "video_length": "00:24:19",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 556948,
+    "view_count": 557023,
     "tags": [
       "もこう",
       "ゲーム",
@@ -2740,7 +2741,7 @@
     "video_length": "02:29:16",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 220252,
+    "view_count": 220289,
     "tags": [
       "もこう",
       "ゲーム",
@@ -2760,7 +2761,7 @@
     "video_length": "02:13:57",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 42363,
+    "view_count": 42365,
     "tags": [
       "もこう",
       "もこうの実況",
@@ -2786,7 +2787,7 @@
     "video_length": "00:45:56",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 346657,
+    "view_count": 346747,
     "tags": [
       "もこう",
       "ゲーム",
@@ -2808,14 +2809,14 @@
     "video_length": "01:40:12",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 368733,
+    "view_count": 368965,
     "tags": [
       "もこう",
       "ゲーム",
       "ゲーム実況動画",
       "Japanese Ramen Simulator"
     ],
-    "like_count": 1814,
+    "like_count": 1817,
     "description": "漢のラーメン動\n\n以下のゲームをプレイしました\nhttps://store.steampowered.com/app/4968640/Japanese_Ramen_Simulator/\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n#ラーメン #二郎"
   },
   {
@@ -2827,14 +2828,14 @@
     "video_length": "01:47:00",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 182788,
+    "view_count": 182820,
     "tags": [
       "もこう",
       "ゲーム",
       "ゲーム実況動画",
       "妖怪ウォッチ3"
     ],
-    "like_count": 1375,
+    "like_count": 1376,
     "description": "かかったわけでない\n\n次https://youtu.be/nYBswLKH9fA\n前https://youtu.be/o_Mj7V5r2Do\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n©2019 LEVEL-5 Inc.\n\n#妖怪ウォッチ3"
   },
   {
@@ -2846,7 +2847,7 @@
     "video_length": "00:39:02",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 359388,
+    "view_count": 359541,
     "tags": [
       "もこう",
       "ゲーム",
@@ -2868,7 +2869,7 @@
     "video_length": "02:22:13",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 190397,
+    "view_count": 190427,
     "tags": [
       "もこう",
       "ゲーム",
@@ -2876,7 +2877,7 @@
       "妖怪ウォッチ3",
       "ニュー妖魔シティ"
     ],
-    "like_count": 1435,
+    "like_count": 1436,
     "description": "次回最終回の予感\n\n次https://youtu.be/o_Mj7V5r2Do\n前https://youtu.be/Zq7L1o3rkiA\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n©2019 LEVEL-5 Inc.\n\n#妖怪ウォッチ3"
   },
   {
@@ -2888,7 +2889,7 @@
     "video_length": "01:10:50",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 230391,
+    "view_count": 230442,
     "tags": [
       "もこう",
       "ゲーム",
@@ -2896,7 +2897,7 @@
       "この家には４人しか住んでいません",
       "ホラー"
     ],
-    "like_count": 1283,
+    "like_count": 1285,
     "description": "アプデが10/5にあったのですが\nそれ以前にプレイしていたためED3つ目以降は別の日に撮ってます。\n\n以下のゲームをプレイしました\nhttps://unityroom.com/games/yonin\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n#この家には4人しか住んでいません #ホラー"
   },
   {
@@ -2908,7 +2909,7 @@
     "video_length": "00:50:22",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 406111,
+    "view_count": 406284,
     "tags": [
       "もこう",
       "ゲーム",
@@ -2929,14 +2930,14 @@
     "video_length": "02:12:10",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 431082,
+    "view_count": 431348,
     "tags": [
       "もこう",
       "ゲーム",
       "ゲーム実況動画",
       "Find The Needle"
     ],
-    "like_count": 1599,
+    "like_count": 1602,
     "description": "探せ、どこまでも\n\n以下のゲームをプレイしました\nhttps://store.steampowered.com/app/5160800/Find_The_Needle/\n\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n#FindTheNeedle"
   },
   {
@@ -2984,7 +2985,7 @@
     "video_length": "01:57:52",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 194842,
+    "view_count": 194863,
     "tags": [
       "もこう",
       "ゲーム",
@@ -2992,7 +2993,7 @@
       "妖怪ウォッチ3",
       "フルーツニャン"
     ],
-    "like_count": 1416,
+    "like_count": 1417,
     "description": "ネガティブーンに取りつかれてしまいました\n妖術キャラは後衛がいいというのは今回まで気づいてません、、ゴミムシですみません、、\n\n次https://youtu.be/o_Mj7V5r2Do\n前https://youtu.be/Z0rBgYXbbC8\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n©2019 LEVEL-5 Inc.\n\n#妖怪ウォッチ3"
   },
   {
@@ -3004,7 +3005,7 @@
     "video_length": "00:07:43",
     "type": "video",
     "channel": "mokouliszt",
-    "view_count": 139177,
+    "view_count": 139230,
     "tags": [
       "もこう",
       "もこうの実況",
@@ -3022,7 +3023,7 @@
     "video_length": "00:12:03",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 244851,
+    "view_count": 244860,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3041,7 +3042,7 @@
     "video_length": "00:54:17",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 365621,
+    "view_count": 365836,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3050,7 +3051,7 @@
       "ポケモン",
       "ジュナイパー"
     ],
-    "like_count": 1655,
+    "like_count": 1656,
     "description": "ラスト必見\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n#ポケモンチャンピオンズ #ジュナイパー #ポケチャン #PokemonChampions"
   },
   {
@@ -3062,7 +3063,7 @@
     "video_length": "02:07:11",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 214507,
+    "view_count": 214542,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3081,7 +3082,7 @@
     "video_length": "00:54:39",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 343686,
+    "view_count": 343768,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3101,14 +3102,14 @@
     "video_length": "01:54:35",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 297123,
+    "view_count": 297200,
     "tags": [
       "もこう",
       "ゲーム",
       "ゲーム実況動画",
       "FeedandGrowFish"
     ],
-    "like_count": 1403,
+    "like_count": 1405,
     "description": "孤高の王者は悲しい最期を遂げる\n\n前https://youtu.be/S9WM5aGO94k\n\n以下のゲームをプレイしました\nhttps://store.steampowered.com/app/429050/Feed_and_Grow_Fish/?l=japanese\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n#feedandgrowfish \n\n00:00 平凡な魚\n01:00:35 タイガーフィッシュ\n01:29:15 イルカ\n01:49:49 メガロドン"
   },
   {
@@ -3120,7 +3121,7 @@
     "video_length": "02:04:04",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 204620,
+    "view_count": 204656,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3129,7 +3130,7 @@
       "妖怪ウォッチ",
       "妖怪ウォッチ3"
     ],
-    "like_count": 1432,
+    "like_count": 1431,
     "description": "サブクエばっかりやってしまった\n次https://youtu.be/Z0rBgYXbbC8\n前https://youtu.be/N4FEityQNp0\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n©2019 LEVEL-5 Inc.\n\n#妖怪ウォッチ3"
   },
   {
@@ -3141,7 +3142,7 @@
     "video_length": "00:44:31",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 376276,
+    "view_count": 376395,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3162,14 +3163,14 @@
     "video_length": "00:34:16",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 382747,
+    "view_count": 382836,
     "tags": [
       "もこう",
       "ゲーム",
       "ゲーム実況動画",
       "妹に運転を教える"
     ],
-    "like_count": 2532,
+    "like_count": 2533,
     "description": "腹痛い\n\nhttps://store.steampowered.com/app/3948460/_/\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n#妹に運転を教える"
   },
   {
@@ -3181,7 +3182,7 @@
     "video_length": "02:08:51",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 212374,
+    "view_count": 212420,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3201,7 +3202,7 @@
     "video_length": "00:50:58",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 196630,
+    "view_count": 196666,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3209,7 +3210,7 @@
       "東方紅魔郷",
       "ラクトガール"
     ],
-    "like_count": 1598,
+    "like_count": 1597,
     "description": "一番好きな曲はラクトガールです\n\n懐かしき東方の血\nプレインエイジア\n緑眼のジェラシー\n月まで届け不死の煙\n亡き王女の為のセプテット\n少女さとり\n春の湊に\n\nこの辺も好きです\n地味に好きなのは\nピュアヒューリーズとか幻視の夜とかです\nピアノで練習もしました\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n#東方 #東方紅魔郷"
   },
   {
@@ -3221,7 +3222,7 @@
     "video_length": "00:51:21",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 387623,
+    "view_count": 387741,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3242,12 +3243,12 @@
     "video_length": "00:08:19",
     "type": "video",
     "channel": "mokouliszt",
-    "view_count": 121968,
+    "view_count": 121984,
     "tags": [
       "もこう",
       "もこうの実況"
     ],
-    "like_count": 587,
+    "like_count": 586,
     "description": "★チャンネル登録→http://goo.gl/9tcDTO\r\n★Twitter→https://twitter.com/mokouliszt\r\n★ブログ→http://t.co/D8NGEpGnMz"
   },
   {
@@ -3259,7 +3260,7 @@
     "video_length": "01:56:08",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 225534,
+    "view_count": 225576,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3279,7 +3280,7 @@
     "video_length": "00:11:14",
     "type": "video",
     "channel": "mokouliszt",
-    "view_count": 110623,
+    "view_count": 110636,
     "tags": [
       "もこう",
       "もこうの実況"
@@ -3296,7 +3297,7 @@
     "video_length": "00:48:37",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 355218,
+    "view_count": 355333,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3304,7 +3305,7 @@
       "ネギガナイト",
       "Pokemon Champions"
     ],
-    "like_count": 1336,
+    "like_count": 1337,
     "description": "ゴースト貫通はやばい\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n#ポケモンチャンピオンズ #ポケチャン #PokemonChampions"
   },
   {
@@ -3316,7 +3317,7 @@
     "video_length": "00:37:05",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 149437,
+    "view_count": 149453,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3335,7 +3336,7 @@
     "video_length": "01:55:03",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 227699,
+    "view_count": 227755,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3354,7 +3355,7 @@
     "video_length": "00:38:33",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 393545,
+    "view_count": 393619,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3376,7 +3377,7 @@
     "video_length": "02:17:42",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 242514,
+    "view_count": 242536,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3396,7 +3397,7 @@
     "video_length": "00:47:32",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 423871,
+    "view_count": 423964,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3443,7 +3444,7 @@
     "video_length": "01:17:08",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 323920,
+    "view_count": 324121,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3465,7 +3466,7 @@
     "video_length": "02:20:44",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 285199,
+    "view_count": 285232,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3485,7 +3486,7 @@
     "video_length": "00:13:42",
     "type": "video",
     "channel": "mokouliszt",
-    "view_count": 137837,
+    "view_count": 137865,
     "tags": [
       "もこう",
       "もこうの実況",
@@ -3503,7 +3504,7 @@
     "video_length": "00:58:39",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 437685,
+    "view_count": 437843,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3525,7 +3526,7 @@
     "video_length": "00:53:49",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 391318,
+    "view_count": 391521,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3546,7 +3547,7 @@
     "video_length": "01:56:42",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 248493,
+    "view_count": 248529,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3568,7 +3569,7 @@
     "video_length": "00:50:27",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 354455,
+    "view_count": 354589,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3615,7 +3616,7 @@
     "video_length": "01:40:19",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 243185,
+    "view_count": 243220,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3635,7 +3636,7 @@
     "video_length": "00:50:15",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 358706,
+    "view_count": 358787,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3656,7 +3657,7 @@
     "video_length": "03:57:49",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 126749,
+    "view_count": 126755,
     "tags": [
       "もこう",
       "もこうの実況",
@@ -3682,7 +3683,7 @@
     "video_length": "00:43:17",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 516835,
+    "view_count": 517111,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3703,7 +3704,7 @@
     "video_length": "00:09:10",
     "type": "video",
     "channel": "mokouliszt",
-    "view_count": 345714,
+    "view_count": 345813,
     "tags": [
       "もこう",
       "もこうの実況",
@@ -3721,7 +3722,7 @@
     "video_length": "02:23:31",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 295214,
+    "view_count": 295262,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3729,7 +3730,7 @@
       "妖怪ウォッチ3",
       "覇道"
     ],
-    "like_count": 2246,
+    "like_count": 2247,
     "description": "妖怪ウォッチ2覇道が発表されていた件\n次https://youtu.be/61tUlXdaqVQ\n前https://youtu.be/13ToEEUgXoQ\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n©2019 LEVEL-5 Inc.\n\n#妖怪ウォッチ3"
   },
   {
@@ -3741,7 +3742,7 @@
     "video_length": "00:47:07",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 466989,
+    "view_count": 467284,
     "like_count": 1848,
     "description": "７年くらいなんも食わんで有名なダイオウグソクムシを使います\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n#ポケモンチャンピオンズ #ポケチャン #PokemonChampions",
     "tags": [
@@ -3763,7 +3764,7 @@
     "video_length": "03:10:33",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 74900,
+    "view_count": 74902,
     "tags": [
       "もこう",
       "もこうの実況",
@@ -3777,7 +3778,7 @@
       "おにや"
     ],
     "number_of_comments": 12262,
-    "like_count": 264,
+    "like_count": 263,
     "description": "#もこう　#切り抜き"
   },
   {
@@ -3789,7 +3790,7 @@
     "video_length": "00:39:48",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 493839,
+    "view_count": 494032,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3864,7 +3865,7 @@
     "video_length": "01:56:29",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 274637,
+    "view_count": 274661,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3872,7 +3873,7 @@
       "妖怪ウォッチ3スキヤキ",
       "妖怪ウォッチ"
     ],
-    "like_count": 2164,
+    "like_count": 2165,
     "description": "しわくちゃんどこや\n次https://youtu.be/pndYjSBt0OY\n前https://youtu.be/Fb66NcEE7i8\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n©2019 LEVEL-5 Inc.\n\n#妖怪ウォッチ3"
   },
   {
@@ -3884,7 +3885,7 @@
     "video_length": "02:06:54",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 327635,
+    "view_count": 327671,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3906,7 +3907,7 @@
     "video_length": "00:54:14",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 539319,
+    "view_count": 539793,
     "tags": [
       "もこう",
       "ゲーム",
@@ -3927,14 +3928,14 @@
     "video_length": "01:45:01",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 498301,
+    "view_count": 498369,
     "tags": [
       "もこう",
       "ゲーム",
       "ゲーム実況動画",
       "妖怪ウォッチ3スキヤキ"
     ],
-    "like_count": 5854,
+    "like_count": 5856,
     "description": "今回の舞台はUSA！？\n次https://youtu.be/Fb66NcEE7i8\n\n\n文句なしの神ゲーらしい「妖怪ウォッチ2」に挑む男。【妖怪ウォッチ2真打】実況プレイ\nhttps://youtu.be/q8q9GX4RF2w\n\nポケモン廃人が「妖怪ウォッチ」に挑む。【妖怪ウォッチ1】実況プレイ\nhttps://youtu.be/ElOksunlYOs\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n©2019 LEVEL-5 Inc.\n\n#妖怪ウォッチ3"
   },
   {
@@ -3946,7 +3947,7 @@
     "video_length": "00:12:21",
     "type": "video",
     "channel": "mokouliszt",
-    "view_count": 82261,
+    "view_count": 82274,
     "tags": [
       "もこう",
       "もこうの実況"
@@ -3963,14 +3964,14 @@
     "video_length": "01:06:00",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 401184,
+    "view_count": 401321,
     "tags": [
       "もこう",
       "ゲーム",
       "ゲーム実況動画",
       "ポケモンチャンピオンズ"
     ],
-    "like_count": 1704,
+    "like_count": 1706,
     "description": "夏風邪長引くから気をつけろ\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n#ポケモンチャンピオンズ #ポケチャン #PokemonChampions"
   },
   {
@@ -3982,7 +3983,7 @@
     "video_length": "03:47:51",
     "type": "stream",
     "channel": "mokoustream",
-    "view_count": 227485,
+    "view_count": 227524,
     "number_of_comments": 38355,
     "tags": [
       "もこう",
@@ -3990,7 +3991,7 @@
       "ゲーム実況動画",
       "マリオカート ワールド"
     ],
-    "like_count": 999,
+    "like_count": 998,
     "description": "#マリオカートワールド\n #もこう"
   },
   {
@@ -4002,14 +4003,14 @@
     "video_length": "01:56:19",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 286164,
+    "view_count": 286214,
     "tags": [
       "もこう",
       "ゲーム",
       "ゲーム実況動画",
       "Project P.I.T.T"
     ],
-    "like_count": 1048,
+    "like_count": 1050,
     "description": "気が付けば人生が溶かされている\n\n以下のゲームをプレイしました\nhttps://store.steampowered.com/app/4026250/Project_PITT/?l=japanese\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n#ProjectP.I.T.T #アヒル"
   },
   {
@@ -4021,13 +4022,13 @@
     "video_length": "00:08:08",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 598563,
+    "view_count": 598761,
     "tags": [
       "もこう",
       "ラーメン",
       "二郎系"
     ],
-    "like_count": 3560,
+    "like_count": 3561,
     "description": "撮影協力：池袋　ラーメン　太る　様\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n#ラーメン\n#二郎系"
   },
   {
@@ -4039,7 +4040,7 @@
     "video_length": "00:50:02",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 357444,
+    "view_count": 357521,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4061,7 +4062,7 @@
     "video_length": "01:07:16",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 66909,
+    "view_count": 66912,
     "number_of_comments": 9607,
     "tags": [
       "もこう",
@@ -4087,7 +4088,7 @@
     "video_length": "00:12:16",
     "type": "video",
     "channel": "mokouliszt",
-    "view_count": 97419,
+    "view_count": 97425,
     "tags": [
       "もこう",
       "もこうの実況"
@@ -4104,14 +4105,14 @@
     "video_length": "03:22:52",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 305513,
+    "view_count": 305684,
     "tags": [
       "もこう",
       "ゲーム",
       "ゲーム実況動画",
       "Shelves and Sorcery: Tidy Up the Enchanted Shop"
     ],
-    "like_count": 1094,
+    "like_count": 1095,
     "description": "この手のゲームやってるとき時間が一瞬で過ぎる。\n\n以下のゲームをプレイしました\nhttps://store.steampowered.com/app/3614130/Shelves_and_Sorcery_Tidy_Up_the_Enchanted_Shop/\n\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n#ShelvesandSorcery:TidyUptheEnchantedShop"
   },
   {
@@ -4123,7 +4124,7 @@
     "video_length": "02:33:41",
     "type": "stream",
     "channel": "mokouliszt",
-    "view_count": 45853,
+    "view_count": 45854,
     "number_of_comments": 5873,
     "tags": [
       "もこう",
@@ -4149,7 +4150,7 @@
     "video_length": "01:01:38",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 427838,
+    "view_count": 427910,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4159,7 +4160,7 @@
       "チャンピオンズ",
       "パンプジン"
     ],
-    "like_count": 2794,
+    "like_count": 2795,
     "description": "巡音ルカみたいでいいね\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n#ポケモンチャンピオンズ #ポケチャン #PokemonChampions"
   },
   {
@@ -4197,7 +4198,7 @@
     "video_length": "01:22:06",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 191711,
+    "view_count": 191776,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4247,13 +4248,13 @@
     "video_length": "02:03:50",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 351221,
+    "view_count": 351359,
     "tags": [
       "もこう",
       "ゲーム",
       "ゲーム実況動画"
     ],
-    "like_count": 1895,
+    "like_count": 1897,
     "description": "最後まで目が離せない\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n#マリオパーティ #ジャンボリー"
   },
   {
@@ -4265,7 +4266,7 @@
     "video_length": "00:50:17",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 370156,
+    "view_count": 370276,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4287,7 +4288,7 @@
     "video_length": "01:51:59",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 164705,
+    "view_count": 164787,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4307,7 +4308,7 @@
     "video_length": "01:00:06",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 315479,
+    "view_count": 315609,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4328,7 +4329,7 @@
     "video_length": "01:49:55",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 199176,
+    "view_count": 199296,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4347,7 +4348,7 @@
     "video_length": "01:03:48",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 97512,
+    "view_count": 97572,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4368,7 +4369,7 @@
     "video_length": "00:18:28",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 246121,
+    "view_count": 246178,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4438,7 +4439,7 @@
     "video_length": "00:37:51",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 271645,
+    "view_count": 271767,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4459,7 +4460,7 @@
     "video_length": "02:41:13",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 216787,
+    "view_count": 216928,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4479,7 +4480,7 @@
     "video_length": "01:03:14",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 273595,
+    "view_count": 273670,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4488,7 +4489,7 @@
       "メガロドン",
       "マッコウクジラ"
     ],
-    "like_count": 1939,
+    "like_count": 1940,
     "description": "どんな魚でも頂点になれる可能性はある\n\n前https://youtu.be/DN5ymLbrpPk\n\n以下のゲームをプレイしました\nhttps://store.steampowered.com/app/429050/Feed_and_Grow_Fish/?l=japanese\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n#FeedandGrowFish"
   },
   {
@@ -4500,7 +4501,7 @@
     "video_length": "00:55:41",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 312223,
+    "view_count": 312319,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4521,7 +4522,7 @@
     "video_length": "02:07:04",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 172592,
+    "view_count": 172638,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4529,7 +4530,7 @@
       "青鬼",
       "青鬼2"
     ],
-    "like_count": 1293,
+    "like_count": 1294,
     "description": "青鬼はいろいろありすぎてよくわからんがこれはやったことない青鬼でした\n完全初見プレイ！\n\n多分前作→https://youtu.be/NNBf_j8Q4TU\n\nhttps://store.steampowered.com/app/4226580/2/?l=japanese\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n#青鬼 #実況プレイ"
   },
   {
@@ -4541,7 +4542,7 @@
     "video_length": "01:59:55",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 88181,
+    "view_count": 88212,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4563,7 +4564,7 @@
     "number_of_comments": 21935,
     "channel": "mokouliszt",
     "type": "stream",
-    "view_count": 79661,
+    "view_count": 79668,
     "tags": [
       "もこう",
       "もこうの実況",
@@ -4640,7 +4641,7 @@
     "video_length": "01:02:37",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 313033,
+    "view_count": 313148,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4688,7 +4689,7 @@
     "video_length": "01:19:40",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 272440,
+    "view_count": 272498,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4707,7 +4708,7 @@
     "video_length": "00:52:02",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 246281,
+    "view_count": 246444,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4729,7 +4730,7 @@
     "video_length": "00:00:31",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 189079,
+    "view_count": 189208,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4749,7 +4750,7 @@
     "number_of_comments": 11321,
     "channel": "mokouliszt",
     "type": "stream",
-    "view_count": 32396,
+    "view_count": 32399,
     "tags": [
       "もこう",
       "もこうの実況",
@@ -4775,7 +4776,7 @@
     "number_of_comments": 106099,
     "channel": "mokoustream",
     "type": "stream",
-    "view_count": 234545,
+    "view_count": 234550,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4793,7 +4794,7 @@
     "video_length": "01:19:43",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 167617,
+    "view_count": 167683,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4814,7 +4815,7 @@
     "number_of_comments": 116786,
     "channel": "mokoustream",
     "type": "stream",
-    "view_count": 266585,
+    "view_count": 266601,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4832,7 +4833,7 @@
     "video_length": "00:44:09",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 284292,
+    "view_count": 284466,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4852,7 +4853,7 @@
     "video_length": "02:11:33",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 353750,
+    "view_count": 353796,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4872,7 +4873,7 @@
     "video_length": "00:53:40",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 314974,
+    "view_count": 315100,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4894,7 +4895,7 @@
     "video_length": "00:07:31",
     "type": "video",
     "channel": "mokouliszt",
-    "view_count": 141233,
+    "view_count": 141324,
     "tags": [
       "もこう",
       "もこうの実況"
@@ -4911,7 +4912,7 @@
     "video_length": "01:18:28",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 144669,
+    "view_count": 144719,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4919,7 +4920,7 @@
       "日常浸食",
       "あるVTuberの日記"
     ],
-    "like_count": 1262,
+    "like_count": 1261,
     "description": "あるVTuberの日記\nhttps://note.com/g59_official/n/n2eaf72a72916"
   },
   {
@@ -4931,7 +4932,7 @@
     "video_length": "00:55:07",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 345211,
+    "view_count": 345376,
     "tags": [
       "もこう",
       "ゲーム",
@@ -4940,7 +4941,7 @@
       "フシギバナ",
       "メガシンカ"
     ],
-    "like_count": 1869,
+    "like_count": 1870,
     "description": "俺にはこのバーナードがいる\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n#ポケモンチャンピオンズ #ポケチャン #PokemonChampions"
   },
   {
@@ -4952,14 +4953,14 @@
     "video_length": "01:39:39",
     "type": "video",
     "channel": "mokoustream",
-    "view_count": 615394,
+    "view_count": 615478,
     "tags": [
       "もこう",
       "ゲーム",
       "ゲーム実況動画",
       "Feed and Grow Fish"
     ],
-    "like_count": 4888,
+    "like_count": 4889,
     "description": "めざせ、頂点を\n\n以下のゲームをプレイしました\nhttps://store.steampowered.com/app/429050/Feed_and_Grow_Fish/?l=japanese\n\n★チャンネル登録→http://goo.gl/p93Mu0\n★Twitter→https://twitter.com/mokouliszt\n\n#FeedandGrowFish"
   },
   {
@@ -4972,7 +4973,7 @@
     "number_of_comments": 9038,
     "channel": "mokouliszt",
     "type": "stream",
-    "view_count": 35437,
+    "view_count": 35439,
     "tags": [
       "もこう",
       "もこうの実況",
